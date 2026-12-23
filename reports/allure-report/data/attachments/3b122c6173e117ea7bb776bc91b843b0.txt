@@ -1,0 +1,2 @@
+2026-12-22 17:22:58 [INFO]: User is logged in and on Cart page
+2026-12-22 17:22:58 [INFO]: Cart page verified successfully

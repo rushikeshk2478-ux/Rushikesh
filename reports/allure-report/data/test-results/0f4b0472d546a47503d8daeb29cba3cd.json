@@ -1,0 +1,448 @@
+{
+  "id": "0f4b0472d546a47503d8daeb29cba3cd",
+  "name": "verify cart page functionality5",
+  "start": 1797940379326,
+  "stop": 1797940382801,
+  "duration": 3475,
+  "status": "passed",
+  "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality5",
+  "retryHash": "d453174c76b641c153fc1280215ddf10.5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "testCaseHash": "d453174c76b641c153fc1280215ddf10",
+  "parametersHash": "5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "playwrite_framework.Saucedemo.spec.js" },
+    { "name": "titlePath", "value": " > chromium > Saucedemo.spec.js > Cart tests" },
+    { "name": "host", "value": "SAGITEC-2487" },
+    { "name": "thread", "value": "pid-47228-worker-1" },
+    { "name": "parentSuite", "value": "chromium" },
+    { "name": "suite", "value": "Saucedemo.spec.js" },
+    { "name": "subSuite", "value": "Cart tests" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["playwrite_framework.Saucedemo.spec.js"],
+    "titlePath": [" > chromium > Saucedemo.spec.js > Cart tests"],
+    "host": ["SAGITEC-2487"],
+    "thread": ["pid-47228-worker-1"],
+    "parentSuite": ["chromium"],
+    "suite": ["Saucedemo.spec.js"],
+    "subSuite": ["Cart tests"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "chromium", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "4e91ed7a62a0657d07bb53784b42862e",
+      "name": "Before Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "251413fdb9727f1509e67bb2da127f14",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "33803af16ba60fe24593afabc9b6e3d0",
+              "name": "Create context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797940379330,
+              "stop": 1797940379340,
+              "duration": 10,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1797940379329,
+          "stop": 1797940379346,
+          "duration": 17,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "55f9636b7065077bd6d836e8f85134b2",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "89b4c141af38b576bf0caf40b31a0c81",
+              "name": "Create page",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797940379346,
+              "stop": 1797940380001,
+              "duration": 655,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1797940379346,
+          "stop": 1797940380001,
+          "duration": 655,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "9fc91f6a6c2e4d0449c44255846e5747",
+          "name": "Fixture \"loginPage\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1797940380002,
+          "stop": 1797940380002,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "29a097ebc4397315d085795d9dbc27d5",
+          "name": "Fixture \"envConfig\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1797940380002,
+          "stop": 1797940380002,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "0750cd5d9799c02ca72dfc1c14e285ba",
+          "name": "Fixture \"loggedInPage\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "744867ae3f678d956648f063640d6d5c",
+              "name": "Navigate",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797940380005,
+              "stop": 1797940380692,
+              "duration": 687,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "0fd53756c06108c83f6e5eb50e65d45c",
+              "name": "Fill \"standard_user\"",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797940380693,
+              "stop": 1797940380806,
+              "duration": 113,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "312bdbd2c18c153c9e1044d138853e1b",
+              "name": "Fill \"secret_sauce\"",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797940380808,
+              "stop": 1797940380842,
+              "duration": 34,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "44a4e1c3d5838b34495d5817b3a645f4",
+              "name": "Click",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797940380844,
+              "stop": 1797940380976,
+              "duration": 132,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            },
+            {
+              "stepId": "15efefed78f0e83242c63045ccacb6f6",
+              "name": "Expect \"toHaveURL\"",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797940380978,
+              "stop": 1797940381079,
+              "duration": 101,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1797940380002,
+          "stop": 1797940381079,
+          "duration": 1077,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "6aff5e526a87f10bbe87a5e673e1eb72",
+          "name": "Fixture \"cartPage\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1797940381079,
+          "stop": 1797940381079,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1797940379328,
+      "stop": 1797940381079,
+      "duration": 1751,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "6f4d6f70aca47491b17749a51c6bb78a",
+      "name": "Click",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1797940381081,
+      "stop": 1797940381169,
+      "duration": 88,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "6bfeb68aaba64cf0dfcb01937431b6d4",
+      "name": "Expect \"toHaveURL\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1797940381170,
+      "stop": 1797940381192,
+      "duration": 22,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "a469e08b69a6e02a4470a44df5f020b4",
+      "name": "Expect \"toBeVisible\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1797940381194,
+      "stop": 1797940381210,
+      "duration": 16,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "bbe51f152dd4116f1439029d1b879367",
+      "name": "Expect \"toBeVisible\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1797940381212,
+      "stop": 1797940381226,
+      "duration": 14,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "stepId": "577e6ef51fda8ebe3a68576f492b2161",
+      "name": "Expect \"toBeVisible\"",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1797940381227,
+      "stop": 1797940381239,
+      "duration": 12,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "e3f913199eeb6fa2ce629c1f1a31e346",
+        "originalFileName": "8c544307-01e7-466d-bd83-e46c2e9e5f07-attachment.zip",
+        "ext": ".zip",
+        "contentType": "application/vnd.allure.playwright-trace",
+        "contentLength": 368607,
+        "name": "trace"
+      },
+      "type": "attachment"
+    },
+    {
+      "stepId": "9cd4727cf5bcdc514b5ea749fa5352b6",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [
+        {
+          "stepId": "286642b5bb6ffc90c63b3b17a641f653",
+          "name": "Fixture \"cartPage\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1797940381241,
+          "stop": 1797940381241,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "76508e756701abd29474537beba12c06",
+          "name": "Fixture \"loggedInPage\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1797940381241,
+          "stop": 1797940381241,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "41058cabc873cffafdf54aed8c9bb1a8",
+          "name": "Fixture \"envConfig\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1797940381241,
+          "stop": 1797940381241,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "f70b1133b51dd1cf862b506dc870ff84",
+          "name": "Fixture \"loginPage\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1797940381241,
+          "stop": 1797940381241,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "0d150c969103cb9aab880196627f9085",
+          "name": "Fixture \"page\"",
+          "status": "passed",
+          "steps": [],
+          "parameters": [],
+          "start": 1797940381241,
+          "stop": 1797940381241,
+          "duration": 0,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        },
+        {
+          "stepId": "7dc682a9f8914f2e073dd992238821f9",
+          "name": "Fixture \"context\"",
+          "status": "passed",
+          "steps": [
+            {
+              "stepId": "d473b0cae308c71dd530ec4e43a86118",
+              "name": "Close context",
+              "status": "passed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797940382789,
+              "stop": 1797940382805,
+              "duration": 16,
+              "type": "step",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1797940381241,
+          "stop": 1797940382805,
+          "duration": 1564,
+          "type": "step",
+          "hasSimilarErrorInSubSteps": false
+        }
+      ],
+      "parameters": [],
+      "start": 1797940381240,
+      "stop": 1797940382823,
+      "duration": 1583,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "956cd0faa733900cee77b7e16fccafee",
+        "originalFileName": "ed5366b2-e0d0-4b0b-989f-b3d9970fa96d-attachment.txt",
+        "ext": ".txt",
+        "contentType": "text/plain",
+        "contentLength": 125,
+        "name": "stdout"
+      },
+      "type": "attachment"
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "d453174c76b641c153fc1280215ddf10",
+    "externalId": "6fbb4879ea1ffde8cbbcc6063259f468",
+    "name": "verify cart page functionality5",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality5"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["chromium", "Saucedemo.spec.js", "Cart tests"]],
+  "retry": false,
+  "titlePath": ["playwrite_framework", "Saucedemo.spec.js", "Cart tests"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "e3f913199eeb6fa2ce629c1f1a31e346",
+        "originalFileName": "8c544307-01e7-466d-bd83-e46c2e9e5f07-attachment.zip",
+        "ext": ".zip",
+        "contentType": "application/vnd.allure.playwright-trace",
+        "contentLength": 368607,
+        "name": "trace"
+      },
+      "type": "attachment"
+    },
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "956cd0faa733900cee77b7e16fccafee",
+        "originalFileName": "ed5366b2-e0d0-4b0b-989f-b3d9970fa96d-attachment.txt",
+        "ext": ".txt",
+        "contentType": "text/plain",
+        "contentLength": 125,
+        "name": "stdout"
+      },
+      "type": "attachment"
+    }
+  ],
+  "order": 22,
+  "categories": []
+}

@@ -1,0 +1,4 @@
+2026-12-22 17:22:52 [INFO]: User is logged in and on inventory page
+2026-12-22 17:22:52 [INFO]: Inventory page verified successfully
+Cart count is: 4
+2026-12-22 17:22:52 [INFO]: Items added to cart successfully, cart count verified successfully

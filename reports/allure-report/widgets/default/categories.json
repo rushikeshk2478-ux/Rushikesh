@@ -1,0 +1,56 @@
+{
+  "roots": ["cat:9ecce49fab629e4b59ec1865d23e0041"],
+  "nodes": {
+    "cat:9ecce49fab629e4b59ec1865d23e0041": {
+      "id": "cat:9ecce49fab629e4b59ec1865d23e0041",
+      "type": "category",
+      "name": "Product errors",
+      "statistic": { "total": 3, "failed": 3 },
+      "childrenIds": ["message:2e12a7f4b6f927a72187b2ede9644c00"],
+      "expand": false
+    },
+    "message:2e12a7f4b6f927a72187b2ede9644c00": {
+      "id": "message:2e12a7f4b6f927a72187b2ede9644c00",
+      "type": "message",
+      "name": "No message",
+      "key": "message",
+      "value": "<Empty>",
+      "statistic": { "total": 3, "failed": 3 },
+      "childrenIds": [
+        "0a21ceb3098670fc9987e5b01bbfe42b",
+        "e2ebb3357ba5544fdca578efd8100276",
+        "0d1db3ee4cb898dac968e8af5ef1de56"
+      ]
+    },
+    "e2ebb3357ba5544fdca578efd8100276": {
+      "id": "e2ebb3357ba5544fdca578efd8100276",
+      "type": "tr",
+      "name": "verify login failed Tc",
+      "status": "failed",
+      "duration": 4,
+      "flaky": false,
+      "retriesCount": 0,
+      "retriesStatusChange": false
+    },
+    "0d1db3ee4cb898dac968e8af5ef1de56": {
+      "id": "0d1db3ee4cb898dac968e8af5ef1de56",
+      "type": "tr",
+      "name": "verify login functionality with invalid credentials",
+      "status": "failed",
+      "duration": 4,
+      "flaky": false,
+      "retriesCount": 0,
+      "retriesStatusChange": false
+    },
+    "0a21ceb3098670fc9987e5b01bbfe42b": {
+      "id": "0a21ceb3098670fc9987e5b01bbfe42b",
+      "type": "tr",
+      "name": "verify add to cart functionality",
+      "status": "failed",
+      "duration": 5,
+      "flaky": false,
+      "retriesCount": 0,
+      "retriesStatusChange": false
+    }
+  }
+}

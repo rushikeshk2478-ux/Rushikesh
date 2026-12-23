@@ -1,0 +1,2 @@
+2026-12-18 12:12:34 [INFO]: Login successful with valid credentials
+2026-12-18 12:12:34 [INFO]: Login verification successful, user is on inventory page

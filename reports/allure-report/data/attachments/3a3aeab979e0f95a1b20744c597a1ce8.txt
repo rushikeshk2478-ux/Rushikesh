@@ -1,0 +1,2 @@
+2026-12-18 07:55:34 [INFO]: User is logged in and on inventory page
+2026-12-18 07:55:34 [INFO]: Inventory page verified successfully

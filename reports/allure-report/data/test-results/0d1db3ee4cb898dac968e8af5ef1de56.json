@@ -1,0 +1,156 @@
+{
+  "id": "0d1db3ee4cb898dac968e8af5ef1de56",
+  "name": "verify login functionality with invalid credentials",
+  "start": 1797920157344,
+  "stop": 1797920157348,
+  "duration": 4,
+  "status": "failed",
+  "fullName": "Saucedemo.spec.js › Login tests › Inventory tests › verify login functionality with invalid credentials",
+  "retryHash": "2942d936a8b2b657f21362dee1b5b666.5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "testCaseHash": "2942d936a8b2b657f21362dee1b5b666",
+  "parametersHash": "5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "playwrite_framework.Saucedemo.spec.js" },
+    {
+      "name": "titlePath",
+      "value": " > chromium > Saucedemo.spec.js > Login tests > Inventory tests"
+    },
+    { "name": "tag", "value": "Inventory" },
+    { "name": "host", "value": "SAGITEC-2487" },
+    { "name": "thread", "value": "pid-46696-worker-2" },
+    { "name": "parentSuite", "value": "chromium" },
+    { "name": "suite", "value": "Saucedemo.spec.js" },
+    { "name": "subSuite", "value": "Login tests > Inventory tests" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["playwrite_framework.Saucedemo.spec.js"],
+    "titlePath": [" > chromium > Saucedemo.spec.js > Login tests > Inventory tests"],
+    "tag": ["Inventory"],
+    "host": ["SAGITEC-2487"],
+    "thread": ["pid-46696-worker-2"],
+    "parentSuite": ["chromium"],
+    "suite": ["Saucedemo.spec.js"],
+    "subSuite": ["Login tests > Inventory tests"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "chromium", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "8f8cce3052c68e42539bf1bb28f7d226",
+      "name": "Before Hooks",
+      "status": "unknown",
+      "steps": [
+        {
+          "stepId": "cd80bf364f9b182d97ef68a375019ddd",
+          "name": "Fixture \"browser\"",
+          "status": "failed",
+          "steps": [
+            {
+              "stepId": "1507a69580a5cc358e43b90aa132055c",
+              "name": "Launch browser",
+              "status": "failed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797920157392,
+              "stop": 1797920248853,
+              "duration": 91461,
+              "type": "step",
+              "message": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+              "trace": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1797920157380,
+          "stop": 1797920248856,
+          "duration": 91476,
+          "type": "step",
+          "message": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+          "trace": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+          "hasSimilarErrorInSubSteps": true
+        }
+      ],
+      "parameters": [],
+      "start": 1797920157366,
+      "stop": 1797920157366,
+      "duration": 0,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "2996acfe28ea4f04e8fc3336143cd08f",
+        "originalFileName": "c967351a-2d56-4e25-adbd-b543e3a49873-attachment.zip",
+        "ext": ".zip",
+        "contentType": "application/vnd.allure.playwright-trace",
+        "contentLength": 971,
+        "name": "trace"
+      },
+      "type": "attachment"
+    },
+    {
+      "stepId": "9e3aae7bfdab7c735ca10c1fd1e6c8bc",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1797920248843,
+      "stop": 1797920248846,
+      "duration": 3,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "2942d936a8b2b657f21362dee1b5b666",
+    "externalId": "8d984cb4974d66ed2d72c1d49336bedb",
+    "name": "verify login functionality with invalid credentials",
+    "fullName": "Saucedemo.spec.js › Login tests › Inventory tests › verify login functionality with invalid credentials"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["chromium", "Saucedemo.spec.js", "Login tests > Inventory tests"]],
+  "retry": false,
+  "titlePath": ["playwrite_framework", "Saucedemo.spec.js", "Login tests", "Inventory tests"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "2996acfe28ea4f04e8fc3336143cd08f",
+        "originalFileName": "c967351a-2d56-4e25-adbd-b543e3a49873-attachment.zip",
+        "ext": ".zip",
+        "contentType": "application/vnd.allure.playwright-trace",
+        "contentLength": 971,
+        "name": "trace"
+      },
+      "type": "attachment"
+    }
+  ],
+  "order": 11,
+  "categories": [
+    {
+      "name": "Product errors",
+      "grouping": [{ "key": "message", "value": "<Empty>", "name": "No message" }]
+    }
+  ]
+}

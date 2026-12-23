@@ -1,0 +1,207 @@
+[
+  {
+    "id": "a8bc26ce4a21d21947bd0ecea3885cb8",
+    "nodeId": "a8bc26ce4a21d21947bd0ecea3885cb8",
+    "name": "verify cart page functionality2",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality2",
+    "retryHash": "035e6ecd299303f68af32bf19b22e8ff.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-0 pid-47228-worker-0 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "4fc0770562da9b941d405482d14245fe",
+    "nodeId": "4fc0770562da9b941d405482d14245fe",
+    "name": "verify cart page functionality8",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality8",
+    "retryHash": "240ccbc692441c55c5077ea3d4995904.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-1 pid-47228-worker-1 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "068f7627bfb6b034cdb85edcbeca4e7c",
+    "nodeId": "068f7627bfb6b034cdb85edcbeca4e7c",
+    "name": "verify cart page functionality1",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality1",
+    "retryHash": "a4bfa8fa130ea91fa63d46faa5567e81.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-1 pid-47228-worker-1 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "436812f86c9747388a2b2557f058c741",
+    "nodeId": "436812f86c9747388a2b2557f058c741",
+    "name": "verify login functionality",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Login tests",
+    "fullName": "Saucedemo.spec.js › Login tests › verify login functionality",
+    "retryHash": "d4e375d6463d1dd7a206567c0b9d9301.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-0 pid-47228-worker-0 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Login tests Login tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "6bde71110d4f93c00b9eb9d84c29c2f1",
+    "nodeId": "6bde71110d4f93c00b9eb9d84c29c2f1",
+    "name": "verify cart page functionality11",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality11",
+    "retryHash": "182423abb0e75959462f0ebfcbfceaf8.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-3 pid-47228-worker-3 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "2a206607e9e178f70ccc27b4a3a46b56",
+    "nodeId": "2a206607e9e178f70ccc27b4a3a46b56",
+    "name": "verify cart page functionality9",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality9",
+    "retryHash": "37429e9678b8be9eb708f871caaeb362.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-3 pid-47228-worker-3 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "e0b22dd2b5f21689da9be48823d04179",
+    "nodeId": "e0b22dd2b5f21689da9be48823d04179",
+    "name": "verify login functionality with invalid credentials",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Inventory tests",
+    "fullName": "Saucedemo.spec.js › Inventory tests › verify login functionality with invalid credentials",
+    "retryHash": "5294082ab9114e30d7052773e6244db3.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js tag:Inventory Inventory host:SAGITEC-2487 SAGITEC-2487 thread:pid-30064-worker-0 pid-30064-worker-0 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Inventory tests Inventory tests",
+    "tags": "Inventory",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "dec13910b3c993e9bb68d9546ba64a15",
+    "nodeId": "dec13910b3c993e9bb68d9546ba64a15",
+    "name": "verify cart page functionality7",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality7",
+    "retryHash": "61e32383212cbc656763716bba5a871a.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-3 pid-47228-worker-3 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "228acf2137994a40ac93c6d67ac16b63",
+    "nodeId": "228acf2137994a40ac93c6d67ac16b63",
+    "name": "verify cart page functionality3",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality3",
+    "retryHash": "5e470b206ba33c38e869c4678f09e016.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-2 pid-47228-worker-2 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "0dcd85c1ba4bdddf63c3fd856afb9476",
+    "nodeId": "0dcd85c1ba4bdddf63c3fd856afb9476",
+    "name": "verify login functionality with invalid credentials",
+    "titlePath": "playwrite_framework Saucedemo.spec.js",
+    "fullName": "Saucedemo.spec.js › verify login functionality with invalid credentials",
+    "retryHash": "88da169318476e0a5b955afa2b1b2d8a.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-1 pid-47228-worker-1 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "f36a3c15bd38c0ab1d9cbaa53aa8b26a",
+    "nodeId": "f36a3c15bd38c0ab1d9cbaa53aa8b26a",
+    "name": "verify cart page functionality10",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality10",
+    "retryHash": "e25e58e4eef5d2e54244fe74c5ef30aa.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-1 pid-47228-worker-1 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "0f4b0472d546a47503d8daeb29cba3cd",
+    "nodeId": "0f4b0472d546a47503d8daeb29cba3cd",
+    "name": "verify cart page functionality5",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality5",
+    "retryHash": "d453174c76b641c153fc1280215ddf10.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-1 pid-47228-worker-1 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "e2ebb3357ba5544fdca578efd8100276",
+    "nodeId": "e2ebb3357ba5544fdca578efd8100276",
+    "name": "verify login failed Tc",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Login tests",
+    "fullName": "Saucedemo.spec.js › Login tests › verify login failed Tc",
+    "retryHash": "91c31ec3c14fb41b3e9f49a480ffe921.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-46696-worker-1 pid-46696-worker-1 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Login tests Login tests",
+    "parameters": "Project:chromium Project chromium",
+    "categories": "Product errors"
+  },
+  {
+    "id": "3c2ccd60ac68eba0a3f2d7faf6fe0d5e",
+    "nodeId": "3c2ccd60ac68eba0a3f2d7faf6fe0d5e",
+    "name": "verify cart page functionality",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Login tests Cart tests",
+    "fullName": "Saucedemo.spec.js › Login tests › Cart tests › verify cart page functionality",
+    "retryHash": "48d1f5befaaff30254b0cfe15fcfcf22.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-46696-worker-0 pid-46696-worker-0 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Login tests > Cart tests Login tests > Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "4a4d7a143627c8d3616fee52b799c40b",
+    "nodeId": "4a4d7a143627c8d3616fee52b799c40b",
+    "name": "verify cart page functionality4",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality4",
+    "retryHash": "42149cfea23c977ea0eba138d4b8fe42.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-3 pid-47228-worker-3 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "b664d0de2e7ec43f36ff7041a64075c7",
+    "nodeId": "b664d0de2e7ec43f36ff7041a64075c7",
+    "name": "verify cart page functionality",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality",
+    "retryHash": "9d813aba615e7f7ac6c9dc10fcae52d2.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-3 pid-47228-worker-3 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "a93d1bfa767dec735fc71e29465f59e2",
+    "nodeId": "a93d1bfa767dec735fc71e29465f59e2",
+    "name": "verify add to cart functionality",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify add to cart functionality",
+    "retryHash": "5782c1085ff219dac033fbbc0a619c1e.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-2 pid-47228-worker-2 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "bff05315ba925de421819d8228c952e7",
+    "nodeId": "bff05315ba925de421819d8228c952e7",
+    "name": "verify cart page functionality6",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Cart tests",
+    "fullName": "Saucedemo.spec.js › Cart tests › verify cart page functionality6",
+    "retryHash": "8c35427bcea3b807bf599ed18a41d986.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-47228-worker-2 pid-47228-worker-2 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Cart tests Cart tests",
+    "parameters": "Project:chromium Project chromium"
+  },
+  {
+    "id": "0d1db3ee4cb898dac968e8af5ef1de56",
+    "nodeId": "0d1db3ee4cb898dac968e8af5ef1de56",
+    "name": "verify login functionality with invalid credentials",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Login tests Inventory tests",
+    "fullName": "Saucedemo.spec.js › Login tests › Inventory tests › verify login functionality with invalid credentials",
+    "retryHash": "2942d936a8b2b657f21362dee1b5b666.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js tag:Inventory Inventory host:SAGITEC-2487 SAGITEC-2487 thread:pid-46696-worker-2 pid-46696-worker-2 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Login tests > Inventory tests Login tests > Inventory tests",
+    "tags": "Inventory",
+    "parameters": "Project:chromium Project chromium",
+    "categories": "Product errors"
+  },
+  {
+    "id": "0a21ceb3098670fc9987e5b01bbfe42b",
+    "nodeId": "0a21ceb3098670fc9987e5b01bbfe42b",
+    "name": "verify add to cart functionality",
+    "titlePath": "playwrite_framework Saucedemo.spec.js Login tests Cart tests",
+    "fullName": "Saucedemo.spec.js › Login tests › Cart tests › verify add to cart functionality",
+    "retryHash": "18012974260d3b84373e6184cc65679d.5bd835b0d6b1d4ada3b9f0db936e82c8",
+    "labels": "package:playwrite_framework.Saucedemo.spec.js playwrite_framework.Saucedemo.spec.js host:SAGITEC-2487 SAGITEC-2487 thread:pid-46696-worker-3 pid-46696-worker-3 parentSuite:chromium chromium suite:Saucedemo.spec.js Saucedemo.spec.js subSuite:Login tests > Cart tests Login tests > Cart tests",
+    "parameters": "Project:chromium Project chromium",
+    "categories": "Product errors"
+  }
+]

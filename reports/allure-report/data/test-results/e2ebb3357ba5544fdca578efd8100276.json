@@ -1,0 +1,151 @@
+{
+  "id": "e2ebb3357ba5544fdca578efd8100276",
+  "name": "verify login failed Tc",
+  "start": 1797920156767,
+  "stop": 1797920156771,
+  "duration": 4,
+  "status": "failed",
+  "fullName": "Saucedemo.spec.js › Login tests › verify login failed Tc",
+  "retryHash": "91c31ec3c14fb41b3e9f49a480ffe921.5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "testCaseHash": "91c31ec3c14fb41b3e9f49a480ffe921",
+  "parametersHash": "5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "playwrite_framework.Saucedemo.spec.js" },
+    { "name": "titlePath", "value": " > chromium > Saucedemo.spec.js > Login tests" },
+    { "name": "host", "value": "SAGITEC-2487" },
+    { "name": "thread", "value": "pid-46696-worker-1" },
+    { "name": "parentSuite", "value": "chromium" },
+    { "name": "suite", "value": "Saucedemo.spec.js" },
+    { "name": "subSuite", "value": "Login tests" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["playwrite_framework.Saucedemo.spec.js"],
+    "titlePath": [" > chromium > Saucedemo.spec.js > Login tests"],
+    "host": ["SAGITEC-2487"],
+    "thread": ["pid-46696-worker-1"],
+    "parentSuite": ["chromium"],
+    "suite": ["Saucedemo.spec.js"],
+    "subSuite": ["Login tests"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "chromium", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "cbe862c93c9a4eca77d1f30bb9ca5e73",
+      "name": "Before Hooks",
+      "status": "unknown",
+      "steps": [
+        {
+          "stepId": "6bbddaa0e95d149ef1eeba738ef6b5e9",
+          "name": "Fixture \"browser\"",
+          "status": "failed",
+          "steps": [
+            {
+              "stepId": "bc3463225b3b0cd7a220df403ca79226",
+              "name": "Launch browser",
+              "status": "failed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797920156832,
+              "stop": 1797920248826,
+              "duration": 91994,
+              "type": "step",
+              "message": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+              "trace": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1797920156828,
+          "stop": 1797920248833,
+          "duration": 92005,
+          "type": "step",
+          "message": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+          "trace": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+          "hasSimilarErrorInSubSteps": true
+        }
+      ],
+      "parameters": [],
+      "start": 1797920156817,
+      "stop": 1797920156817,
+      "duration": 0,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "0836884a00c224af14e658d1392fc7ae",
+        "originalFileName": "7007b19a-447b-47c6-ba7f-a56512e3a195-attachment.zip",
+        "ext": ".zip",
+        "contentType": "application/vnd.allure.playwright-trace",
+        "contentLength": 976,
+        "name": "trace"
+      },
+      "type": "attachment"
+    },
+    {
+      "stepId": "e3aa62d8b95de3118fb819a4fc85e418",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1797920248823,
+      "stop": 1797920248826,
+      "duration": 3,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "91c31ec3c14fb41b3e9f49a480ffe921",
+    "externalId": "6954fe0be7045b76ba1c00849defd47e",
+    "name": "verify login failed Tc",
+    "fullName": "Saucedemo.spec.js › Login tests › verify login failed Tc"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["chromium", "Saucedemo.spec.js", "Login tests"]],
+  "retry": false,
+  "titlePath": ["playwrite_framework", "Saucedemo.spec.js", "Login tests"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "0836884a00c224af14e658d1392fc7ae",
+        "originalFileName": "7007b19a-447b-47c6-ba7f-a56512e3a195-attachment.zip",
+        "ext": ".zip",
+        "contentType": "application/vnd.allure.playwright-trace",
+        "contentLength": 976,
+        "name": "trace"
+      },
+      "type": "attachment"
+    }
+  ],
+  "order": 9,
+  "categories": [
+    {
+      "name": "Product errors",
+      "grouping": [{ "key": "message", "value": "<Empty>", "name": "No message" }]
+    }
+  ]
+}

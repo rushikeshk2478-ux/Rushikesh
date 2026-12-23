@@ -1,0 +1,151 @@
+{
+  "id": "0a21ceb3098670fc9987e5b01bbfe42b",
+  "name": "verify add to cart functionality",
+  "start": 1797920157394,
+  "stop": 1797920157399,
+  "duration": 5,
+  "status": "failed",
+  "fullName": "Saucedemo.spec.js › Login tests › Cart tests › verify add to cart functionality",
+  "retryHash": "18012974260d3b84373e6184cc65679d.5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "testCaseHash": "18012974260d3b84373e6184cc65679d",
+  "parametersHash": "5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "environmentHash": null,
+  "flaky": false,
+  "muted": false,
+  "known": false,
+  "isRetry": false,
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    { "name": "package", "value": "playwrite_framework.Saucedemo.spec.js" },
+    { "name": "titlePath", "value": " > chromium > Saucedemo.spec.js > Login tests > Cart tests" },
+    { "name": "host", "value": "SAGITEC-2487" },
+    { "name": "thread", "value": "pid-46696-worker-3" },
+    { "name": "parentSuite", "value": "chromium" },
+    { "name": "suite", "value": "Saucedemo.spec.js" },
+    { "name": "subSuite", "value": "Login tests > Cart tests" }
+  ],
+  "groupedLabels": {
+    "language": ["javascript"],
+    "framework": ["playwright"],
+    "package": ["playwrite_framework.Saucedemo.spec.js"],
+    "titlePath": [" > chromium > Saucedemo.spec.js > Login tests > Cart tests"],
+    "host": ["SAGITEC-2487"],
+    "thread": ["pid-46696-worker-3"],
+    "parentSuite": ["chromium"],
+    "suite": ["Saucedemo.spec.js"],
+    "subSuite": ["Login tests > Cart tests"]
+  },
+  "parameters": [
+    { "name": "Project", "value": "chromium", "hidden": false, "excluded": false, "masked": false }
+  ],
+  "links": [],
+  "steps": [
+    {
+      "stepId": "3809ddf55aee48fd17a6efb362acb7c7",
+      "name": "Before Hooks",
+      "status": "unknown",
+      "steps": [
+        {
+          "stepId": "0d152ce52a84031fc38c9a77d6492d1c",
+          "name": "Fixture \"browser\"",
+          "status": "failed",
+          "steps": [
+            {
+              "stepId": "1b8101a3934c2f4b9652c48094e673bb",
+              "name": "Launch browser",
+              "status": "failed",
+              "steps": [],
+              "parameters": [],
+              "start": 1797920157447,
+              "stop": 1797920248851,
+              "duration": 91404,
+              "type": "step",
+              "message": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+              "trace": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+              "hasSimilarErrorInSubSteps": false
+            }
+          ],
+          "parameters": [],
+          "start": 1797920157442,
+          "stop": 1797920248857,
+          "duration": 91415,
+          "type": "step",
+          "message": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+          "trace": "Fixture \"browser\" timeout of 0ms exceeded during setup.",
+          "hasSimilarErrorInSubSteps": true
+        }
+      ],
+      "parameters": [],
+      "start": 1797920157431,
+      "stop": 1797920157431,
+      "duration": 0,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    },
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "d2b7ab8b6ff9fc8ebdb627c279b68b87",
+        "originalFileName": "6710ad81-3a01-49a4-9fa3-7cca88260d9f-attachment.zip",
+        "ext": ".zip",
+        "contentType": "application/vnd.allure.playwright-trace",
+        "contentLength": 975,
+        "name": "trace"
+      },
+      "type": "attachment"
+    },
+    {
+      "stepId": "86bf480141a2a913d67e8058e5be023b",
+      "name": "After Hooks",
+      "status": "passed",
+      "steps": [],
+      "parameters": [],
+      "start": 1797920248848,
+      "stop": 1797920248852,
+      "duration": 4,
+      "type": "step",
+      "hasSimilarErrorInSubSteps": false
+    }
+  ],
+  "error": {},
+  "testCase": {
+    "id": "18012974260d3b84373e6184cc65679d",
+    "externalId": "9f60dd60ea30e80c9622add048a6e1a6",
+    "name": "verify add to cart functionality",
+    "fullName": "Saucedemo.spec.js › Login tests › Cart tests › verify add to cart functionality"
+  },
+  "environment": "default",
+  "setup": [],
+  "teardown": [],
+  "history": [],
+  "retries": [],
+  "breadcrumbs": [["chromium", "Saucedemo.spec.js", "Login tests > Cart tests"]],
+  "retry": false,
+  "titlePath": ["playwrite_framework", "Saucedemo.spec.js", "Login tests", "Cart tests"],
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "attachments": [
+    {
+      "link": {
+        "used": true,
+        "missed": false,
+        "id": "d2b7ab8b6ff9fc8ebdb627c279b68b87",
+        "originalFileName": "6710ad81-3a01-49a4-9fa3-7cca88260d9f-attachment.zip",
+        "ext": ".zip",
+        "contentType": "application/vnd.allure.playwright-trace",
+        "contentLength": 975,
+        "name": "trace"
+      },
+      "type": "attachment"
+    }
+  ],
+  "order": 12,
+  "categories": [
+    {
+      "name": "Product errors",
+      "grouping": [{ "key": "message", "value": "<Empty>", "name": "No message" }]
+    }
+  ]
+}

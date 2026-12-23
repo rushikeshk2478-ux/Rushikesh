@@ -1,0 +1,159 @@
+{
+  "general": {
+    "8cc7f484-e375-430b-95de-03289c5de2dd": {
+      "type": "currentStatus",
+      "title": "Current status",
+      "data": { "total": 20, "passed": 16, "failed": 3, "skipped": 1 }
+    },
+    "a037a1b3-3937-42f1-a24e-fc857cfc0dec": {
+      "type": "statusDynamics",
+      "title": "Status dynamics",
+      "data": [
+        {
+          "statistic": { "total": 20, "failed": 3, "passed": 16, "skipped": 1 },
+          "id": "current",
+          "timestamp": 1797940393732,
+          "name": "current"
+        }
+      ]
+    },
+    "ed44fd93-0642-40f0-85dd-2fcee9cca734": {
+      "type": "testResultSeverities",
+      "title": "Test results by severities",
+      "data": [
+        { "id": "blocker", "passed": 0, "failed": 0, "broken": 0, "skipped": 0, "unknown": 0 },
+        { "id": "critical", "passed": 0, "failed": 0, "broken": 0, "skipped": 0, "unknown": 0 },
+        { "id": "normal", "passed": 0, "failed": 0, "broken": 0, "skipped": 0, "unknown": 0 },
+        { "id": "minor", "passed": 0, "failed": 0, "broken": 0, "skipped": 0, "unknown": 0 },
+        { "id": "trivial", "passed": 0, "failed": 0, "broken": 0, "skipped": 0, "unknown": 0 },
+        { "id": "unset", "passed": 16, "failed": 3, "broken": 0, "skipped": 1, "unknown": 0 }
+      ],
+      "levels": ["blocker", "critical", "normal", "minor", "trivial", "unset"],
+      "statuses": ["passed", "failed", "broken", "skipped", "unknown"]
+    },
+    "c85669ee-ddd2-429f-9c01-6c1c3c554406": {
+      "type": "statusTransitions",
+      "title": "Status transitions",
+      "data": []
+    },
+    "aec69081-6c87-4d2a-a696-855292becab0": {
+      "type": "testBaseGrowthDynamics",
+      "title": "Test base growth dynamics",
+      "data": [],
+      "statuses": ["failed", "broken", "passed", "skipped", "unknown"]
+    },
+    "bef73976-58dc-4a72-9689-fd41ad35d687": {
+      "type": "coverageDiff",
+      "title": "Coverage diff map",
+      "treeMap": {
+        "id": "root",
+        "newCount": 0,
+        "deletedCount": 0,
+        "disabledCount": 0,
+        "enabledCount": 0,
+        "colorValue": 0.5
+      }
+    },
+    "161e808b-971d-4392-9686-2d3c8f47e0d3": {
+      "type": "successRateDistribution",
+      "title": "Success rate distribution",
+      "treeMap": {
+        "id": "root",
+        "eligibleCount": 0,
+        "passedTests": 0,
+        "failedTests": 0,
+        "otherTests": 0
+      }
+    },
+    "7bb80408-b31a-4d5e-815f-a66b51511cbd": {
+      "type": "problemsDistribution",
+      "title": "Problems distribution by environment",
+      "data": []
+    },
+    "12addaa5-9901-4e5f-989e-13fdeb5f2c7c": {
+      "data": [],
+      "keys": {},
+      "type": "stabilityDistribution",
+      "title": "Stability distribution by features",
+      "threshold": 90
+    },
+    "0e6d2bad-d5e8-4883-ad4c-8c69b8feacb4": {
+      "data": [],
+      "keys": {},
+      "type": "stabilityDistribution",
+      "title": "Stability distribution by epics",
+      "threshold": 90
+    },
+    "561ef2f8-0fea-4bcc-a7b3-7535bd81ef0a": {
+      "data": [],
+      "keys": {},
+      "type": "stabilityDistribution",
+      "title": "Stability distribution by stories",
+      "threshold": 90
+    },
+    "a6519112-4994-44c4-9cfa-49874d995d8d": {
+      "data": [
+        { "from": 0, "to": 4349, "rIrNIJPJkqaKEU0utaeRr": 17 },
+        { "from": 4350, "to": 8699, "rIrNIJPJkqaKEU0utaeRr": 2 },
+        { "from": 8700, "to": 13049, "rIrNIJPJkqaKEU0utaeRr": 2 },
+        { "from": 13050, "to": 17399, "rIrNIJPJkqaKEU0utaeRr": 1 },
+        { "from": 17400, "to": 21748, "rIrNIJPJkqaKEU0utaeRr": 6 }
+      ],
+      "type": "durations",
+      "title": "Durations histogram",
+      "keys": { "rIrNIJPJkqaKEU0utaeRr": "none" },
+      "groupBy": "none"
+    },
+    "b24a6f25-c479-4839-91e8-d0e2803f4486": {
+      "data": [],
+      "type": "durations",
+      "title": "Durations by layer histogram",
+      "keys": {},
+      "groupBy": "layer"
+    },
+    "40e77df4-2704-4c7a-bab5-bbb4d10a0fdf": {
+      "type": "durationDynamics",
+      "title": "Durations dynamics",
+      "data": [
+        {
+          "id": "current",
+          "timestamp": 1797940393732,
+          "duration": 106555,
+          "sequentialDuration": 207411,
+          "speedup": 1.95
+        }
+      ]
+    },
+    "ea935118-0327-4d2b-981f-e81deb56dbdb": {
+      "type": "statusAgePyramid",
+      "title": "Status age pyramid",
+      "data": [
+        {
+          "id": "current",
+          "timestamp": 1797940393732,
+          "failed": 0,
+          "broken": 0,
+          "skipped": 0,
+          "unknown": 0
+        }
+      ],
+      "statuses": ["failed", "broken", "skipped", "unknown"]
+    },
+    "9eb9e53d-e49e-4e49-a4d3-ef1b6b20f262": {
+      "type": "testingPyramid",
+      "title": "Testing pyramid",
+      "data": [
+        { "layer": "unit", "testCount": 0, "successRate": 0, "eligibleCount": 0, "percentage": 0 },
+        {
+          "layer": "integration",
+          "testCount": 0,
+          "successRate": 0,
+          "eligibleCount": 0,
+          "percentage": 0
+        },
+        { "layer": "e2e", "testCount": 0, "successRate": 0, "eligibleCount": 0, "percentage": 0 }
+      ]
+    }
+  },
+  "byEnv": {}
+}
